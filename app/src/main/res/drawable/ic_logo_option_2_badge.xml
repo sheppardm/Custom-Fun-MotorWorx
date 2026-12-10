@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Shield Badge Background -->
+    <path
+        android:fillColor="#1E1E24"
+        android:strokeColor="#FFC107"
+        android:strokeWidth="4"
+        android:pathData="M48,8 L80,20 L80,56 C80,74 48,88 48,88 C48,88 16,74 16,56 L16,20 Z" />
+    <!-- Checkered Racing Stripe -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M32,24 h8 v8 h-8 z M48,24 h8 v8 h-8 z M56,32 h8 v8 h-8 z M40,32 h8 v8 h-8 z" />
+    <!-- MW Monogram -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M28,48 L36,70 L48,54 L60,70 L68,48" />
+</vector>

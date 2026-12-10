@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Minimalist Helmet Outer Shell -->
+    <path
+        android:fillColor="#1E1E24"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:pathData="M24,64 C20,44 32,16 56,16 C76,16 84,36 80,56 C78,64 70,72 58,72 L36,72 C28,72 24,68 24,64 Z" />
+    <!-- Visor Tint Cutout -->
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M48,30 C60,30 72,36 74,46 L52,48 C44,48 40,42 48,30 Z" />
+    <!-- Lightning Spark Visor Accent -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M40,78 L52,78 L46,86 L56,86 L42,94 L46,84 L38,84 Z" />
+</vector>

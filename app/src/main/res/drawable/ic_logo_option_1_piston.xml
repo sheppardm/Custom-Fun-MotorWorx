@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Outer Racing Wheel Rim -->
+    <path
+        android:fillColor="#1E1E24"
+        android:strokeColor="#FF6B00"
+        android:strokeWidth="4"
+        android:pathData="M48,8 A40,40 0 1,0 48,88 A40,40 0 1,0 48,8 Z" />
+    <!-- Inner Tire Tread Accents -->
+    <path
+        android:strokeColor="#FFC107"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M48,16 A32,32 0 0,1 76,32 M76,64 A32,32 0 0,1 48,80 M20,64 A32,32 0 0,1 20,32" />
+    <!-- Piston Head & Rod Emblem -->
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M38,28 h20 v16 h-20 z" />
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M42,24 h12 v4 h-12 z" />
+    <path
+        android:strokeColor="#C0C0C0"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M48,44 L48,68" />
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M44,68 A4,4 0 1,0 52,68 A4,4 0 1,0 44,68 Z" />
+</vector>

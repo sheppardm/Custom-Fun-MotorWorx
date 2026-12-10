@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Custom Fun MotorWorx</string>
+    <string name="title_login">MotorWorx Login</string>
+    <string name="title_select_profile">Select User Profile</string>
+    <string name="title_create_profile">Create Custom Profile</string>
+    <string name="title_edit_profile">Edit Profile Details</string>
+    <string name="title_dashboard">MotorWorx Dashboard</string>
+    <string name="title_projects">Custom Projects</string>
+    <string name="title_create_project">New Vehicle Project</string>
+    <string name="title_project_details">Project Overview</string>
+    <string name="title_vendor_parts">Third-Party &amp; OEM Parts</string>
+    <string name="title_invoice">Project Progress Invoice</string>
+    <string name="title_merchandise">Safety Gear &amp; Manufacturer Store</string>
+    <string name="title_chat">Specialist Chat &amp; Approvals</string>
+
+    <!-- User Profile Fields -->
+    <string name="label_first_name">First Name</string>
+    <string name="label_last_name">Last Name</string>
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_phone">Phone Number</string>
+    <string name="label_home_address">Home Address</string>
+    <string name="label_shipping_address">Shipping Address</string>
+
+    <!-- Vehicle & Project Fields -->
+    <string name="label_year">Year</string>
+    <string name="label_make">Make</string>
+    <string name="label_model">Model</string>
+    <string name="label_vin">Vehicle Identification Number (VIN)</string>
+    <string name="label_vin_active">Active Manufacturer Link</string>
+    <string name="label_vin_inactive">Custom Project Build (VIN Inactive/Unavailable)</string>
+
+    <!-- Colors & Finishes -->
+    <string name="label_current_color">Current Project Color</string>
+    <string name="label_completed_color">Completed Project Color</string>
+    <string name="finish_gloss">Gloss</string>
+    <string name="finish_matte">Matte</string>
+    <string name="finish_metallic">Metallic</string>
+    <string name="finish_chromoly">Chromoly</string>
+
+    <!-- Parts & Warranty -->
+    <string name="condition_new">New OEM / Aftermarket</string>
+    <string name="condition_used">Used / Refurbished</string>
+    <string name="source_oem">Direct Manufacturer OEM</string>
+    <string name="source_vendor">Third-Party Vendor</string>
+    <string name="warranty_manufacturer">Manufacturer Warranty</string>
+    <string name="warranty_workmanship">Shop Workmanship Warranty</string>
+
+    <!-- Buttons -->
+    <string name="btn_login">Sign In</string>
+    <string name="btn_create_account">Create New Profile</string>
+    <string name="btn_save">Save Changes</string>
+    <string name="btn_add_project">Create Project</string>
+    <string name="btn_add_part">Add Part to Invoice</string>
+    <string name="btn_email_invoice">Email Progress Invoice</string>
+    <string name="btn_approve">Approve Change</string>
+    <string name="btn_decline">Decline</string>
+    <string name="btn_pay_now">Pay Now</string>
+    <string name="btn_choose_logo">Select App Logo</string>
+
+    <!-- Logo Options -->
+    <string name="logo_opt_1">Option 1: Speed Wheel &amp; Piston</string>
+    <string name="logo_opt_2">Option 2: Apex MotorWorx Badge</string>
+    <string name="logo_opt_3">Option 3: Modern Tachometer</string>
+    <string name="logo_opt_4">Option 4: Chromoly Gear Shield</string>
+    <string name="logo_opt_5">Option 5: Minimalist Helmet &amp; Spark</string>
+</resources>

@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Outer Chromoly Gear Teeth Ring -->
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M44,8 h8 v8 h-8 z M44,80 h8 v8 h-8 z M8,44 h8 v8 h-8 z M80,44 h8 v8 h-8 z M22,22 h8 v8 h-8 z M66,66 h8 v8 h-8 z M66,22 h8 v8 h-8 z M22,66 h8 v8 h-8 z" />
+    <!-- Gear Core -->
+    <path
+        android:fillColor="#1E1E24"
+        android:strokeColor="#C0C0C0"
+        android:strokeWidth="5"
+        android:pathData="M48,18 A30,30 0 1,0 48,78 A30,30 0 1,0 48,18 Z" />
+    <!-- 6 Spokes -->
+    <path
+        android:strokeColor="#FF6B00"
+        android:strokeWidth="4"
+        android:pathData="M48,18 L48,78 M22,33 L74,63 M22,63 L74,33" />
+    <!-- Center Hub -->
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M42,48 A6,6 0 1,0 54,48 A6,6 0 1,0 42,48 Z" />
+</vector>
